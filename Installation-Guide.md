@@ -7,7 +7,7 @@ To set up TMC-File-Transfer, follow the instructions outlined below. Make sure a
 Before you start, make sure you have the following information, as it is all mandatory:
 
 1. **Fork the Repository**:
-   - Fork the repository you want to work with. This will create a personal copy that you can modify without affecting the original project.
+   - Fork this repository . This will create a personal copy that you can modify without affecting the original project.
 
 1. **Create a Cloudflare Account**:
    - Here you can find all the information you need to [create a Cloudflare account](https://developers.cloudflare.com/fundamentals/setup/account/create-account/). Please do not forget to confirm your account.
