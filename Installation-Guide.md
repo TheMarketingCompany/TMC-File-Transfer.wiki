@@ -33,7 +33,7 @@ Before you start, make sure you have the following information, as it is all man
 # Install Steps for Configuring TMC-File-Transfer
 
 ## 1. Environment Variables in Cloudflare Pages
-- Make sure you add the following environment variables exactly as described:
+- Make sure you add the following environment variables exactly as described in the setting of your created Page:
   - **R2 API Key ID:** `KEY_ID`
   - **R2 API Key:** `KEY`
   - **R2 Endpoint:** `endpoint`
