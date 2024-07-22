@@ -39,7 +39,7 @@ Before you start, make sure you have the following information, as it is all man
   - **R2 Secret Access Key:** `KEY`
     Example: `KEY`=`ff8091e012bf51c7adeb76194e1244de8fbde06647ab3462fb762e23be6183d`
   - **R2 Endpoint:** `endpoint`
-    You will find it in the settings of the R2 bucket.
+    You will find it in the settings of the R2 bucket as "S3 API".
   - **R2 Bucket:** `bucket` 
     Its the bucket name.
 - Check the spelling, casing, and capitalization of the variables, as these are typically case-sensitive.
