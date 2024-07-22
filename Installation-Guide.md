@@ -16,7 +16,7 @@ Before you start, make sure you have the following information, as it is all man
    - Follow the [documentation to create an R2 bucket](https://developers.cloudflare.com/r2/buckets/create-buckets/). It will be necessary to add a credit card or Paypal account in the web interface. Please don't forget to add your billing address.
 
 3. A **Cloudflare R2 API Key**:
-   - Create an R2 API key via the [Cloudflare documentation](https://developers.cloudflare.com/r2/api/s3/tokens/).
+   - Create an R2 API key via the [Cloudflare documentation](https://developers.cloudflare.com/r2/api/s3/tokens/). Make sure that you use read and write permissions for objects.
 
 4. A **Cloudflare Account ID**:
    - You can find information on retrieving your Account ID in the [Cloudflare documentation](https://developers.cloudflare.com/pages/how-to/use-direct-upload-with-continuous-integration/).
