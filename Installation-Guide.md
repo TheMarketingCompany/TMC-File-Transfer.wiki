@@ -34,10 +34,14 @@ Before you start, make sure you have the following information, as it is all man
 
 ## 1. Environment Variables in Cloudflare Pages
 - Make sure you add the following environment variables exactly as described in the setting of your created Page. Make sure that you do that for "production":
-  - **R2 Access Key ID:** `KEY_ID` example: `KEY_ID`=`4a0d42c43135ee64598f687ed738498`
-  - **R2 Secret Access Key:** `KEY` example: `KEY`=`ff8091e012bf51c7adeb76194e1244de8fbde06647ab3462fb762e23be6183d`
-  - **R2 Endpoint:** `endpoint` you will find it in the settings of the R2 bucket.
-  - **R2 Bucket:** `bucket` its the bucket name.
+  - **R2 Access Key ID:** `KEY_ID`
+    Example: `KEY_ID`=`4a0d42c43135ee64598f687ed738498`
+  - **R2 Secret Access Key:** `KEY`
+    Example: `KEY`=`ff8091e012bf51c7adeb76194e1244de8fbde06647ab3462fb762e23be6183d`
+  - **R2 Endpoint:** `endpoint`
+    You will find it in the settings of the R2 bucket.
+  - **R2 Bucket:** `bucket` 
+    Its the bucket name.
 - Check the spelling, casing, and capitalization of the variables, as these are typically case-sensitive.
 
 ## 2. GitHub Secrets
