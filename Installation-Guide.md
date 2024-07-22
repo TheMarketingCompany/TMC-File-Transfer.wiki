@@ -4,7 +4,7 @@ To set up TMC-File-Transfer, follow the instructions outlined below. Make sure a
 
 ## Prerequisites
 
-Before you begin, ensure you have the following:
+Before you start, make sure you have the following information, as it is all mandatory:
 
 1. **Fork the Repository**:
    - Fork the repository you want to work with. This will create a personal copy that you can modify without affecting the original project.
