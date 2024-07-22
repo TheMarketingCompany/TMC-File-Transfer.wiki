@@ -10,7 +10,7 @@ Before you begin, ensure you have the following:
    - Fork the repository you want to work with. This will create a personal copy that you can modify without affecting the original project.
 
 1. **Create a Cloudflare Account**:
-   - Here you can find all the information you need to [create a Cloudflare account](https://developers.cloudflare.com/fundamentals/setup/account/create-account/).
+   - Here you can find all the information you need to [create a Cloudflare account](https://developers.cloudflare.com/fundamentals/setup/account/create-account/). Please do not forget to confirm your account.
 
 2. A **Cloudflare R2 Bucket**:
    - Follow the [documentation to create an R2 bucket](https://developers.cloudflare.com/r2/buckets/create-buckets/). It will be necessary to add a credit card or Paypal account in the web interface, as you could quickly use up more than 10GB of storage and fall out of the free tier.
