@@ -64,13 +64,13 @@ Before you start, make sure you have the following information, as it is all man
 - Commit and push your changes.
 
 ## 4. Set CORS Configuration for the R2 Bucket
-To enable Cross-Origin Resource Sharing (CORS) for your R2 bucket, go into the settings of your bucket, configure the CORS Policy and configure it with the following settings. Do not forget to remove the example code:
+To enable Cross-Origin Resource Sharing (CORS) for your R2 bucket, go into the settings of your bucket, configure the CORS Policy and configure it with the following settings. Do not forget to remove the example code and change the `AllowedOrigins` to your Pages Domain. You find this Domain in the Deployments section of your Page:
 
 `
 [
   {
     "AllowedOrigins": [
-      "https://uploads.tmc.jetzt"
+      "https://your.domain"
     ],
     "AllowedMethods": [
       "HEAD",
@@ -88,8 +88,6 @@ To enable Cross-Origin Resource Sharing (CORS) for your R2 bucket, go into the s
   }
 ]
 `
-
-## 5. 
 
 ## Additional Note
 If you still encounter issues after testing, it might be helpful to repeat the steps with another Cloudflare project or minimal examples to ensure that the problem is not specific to your current setup.
