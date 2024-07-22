@@ -40,7 +40,7 @@ Before you start, make sure you have the following information, as it is all man
     Example: `KEY`=`ff8091e012bf51c7adeb76194e1244de8fbde06647ab3462fb762e23be6183d`
   - **R2 Endpoint:** `endpoint`
     You will find it in the settings of the R2 bucket as "S3 API". Make sure you remove the bucket name from the endpoint.
-    Example: `https://152a1fcd0eebb96d1bc30d14b5a6af58.eu.r2.cloudflarestorage.com/`
+    Example: `endpoint`=`https://152a1fcd0eebb96d1bc30d14b5a6af58.eu.r2.cloudflarestorage.com/`
   - **R2 Bucket:** `bucket` 
     Its the bucket name.
 - Check the spelling, casing, and capitalization of the variables, as these are typically case-sensitive.
