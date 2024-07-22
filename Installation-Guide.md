@@ -92,7 +92,7 @@ To enable Cross-Origin Resource Sharing (CORS) for your R2 bucket, go into the s
 ## Additional Note
 If you still encounter issues after testing, it might be helpful to repeat the steps with another Cloudflare project or minimal examples to ensure that the problem is not specific to your current setup.
 
-And check [this steps](https://github.com/TheMarketingCompany/TMC-File-Transfer/wiki/Debug-Help):
+And check [this steps](https://github.com/TheMarketingCompany/TMC-File-Transfer/wiki/Debug-Help).
 
 If you have further questions or if specific issues have arisen, please let me know! I'm here to help.
 
