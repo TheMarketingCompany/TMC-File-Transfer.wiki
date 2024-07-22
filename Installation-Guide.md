@@ -47,11 +47,15 @@ Before you start, make sure you have the following information, as it is all man
 - Check the spelling, casing, and capitalization of the variables, as these are typically case-sensitive.
 
 ## 2. GitHub Secrets
+- Go to the repository settings under Actions secrets and variables and create the following:
 - Ensure that the secret for the Cloudflare Account API Token is created correctly:
-  - **CLOUDFLARE_API_TOKEN:** `CLOUDFLARE_API_TOKEN`
+  - **CLOUDFLARE API TOKEN:** `CLOUDFLARE_API_TOKEN`
+    Example: `CLOUDFLARE_API_TOKEN`=`-kIzixQzbUNtj5JfzNjS8BV9hpl1UZ7OHyIoE4at`
 - Verify that the following variables are correctly added to your GitHub project:
   - **Cloudflare Account ID:** `YOUR_ACCOUNT_ID`
+    Example: `YOUR_ACCOUNT_ID`=`152a1fcd0bbaa96d1bc30d14b5a6af58`
   - **Cloudflare Pages Name:** `YOUR_PROJECT_NAME`
+    This is the name of your Cloudflare Page.
 - Make sure the account ID and page name do not contain any spaces or unwanted characters.
 
 ## 3. `wrangler.toml`
