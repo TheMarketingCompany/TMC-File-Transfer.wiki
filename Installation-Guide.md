@@ -63,7 +63,7 @@ Before you start, make sure you have the following information, as it is all man
 - Commit and push your changes.
 
 ## 4. Set CORS Configuration for the R2 Bucket
-To enable Cross-Origin Resource Sharing (CORS) for your R2 bucket, go into the settings of your bucket and configure the CORS Policy and configure it with the following settings:
+To enable Cross-Origin Resource Sharing (CORS) for your R2 bucket, go into the settings of your bucket, configure the CORS Policy and configure it with the following settings:
 
 `
 [
