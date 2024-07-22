@@ -13,7 +13,7 @@ Before you start, make sure you have the following information, as it is all man
    - Here you can find all the information you need to [create a Cloudflare account](https://developers.cloudflare.com/fundamentals/setup/account/create-account/). Please do not forget to confirm your account.
 
 2. A **Cloudflare R2 Bucket**:
-   - Follow the [documentation to create an R2 bucket](https://developers.cloudflare.com/r2/buckets/create-buckets/). It will be necessary to add a credit card or Paypal account in the web interface, as you could quickly use up more than 10GB of storage and fall out of the free tier.
+   - Follow the [documentation to create an R2 bucket](https://developers.cloudflare.com/r2/buckets/create-buckets/). It will be necessary to add a credit card or Paypal account in the web interface. Please don't forget to add your billing address.
 
 3. A **Cloudflare R2 API Key**:
    - Create an R2 API key via the [Cloudflare documentation](https://developers.cloudflare.com/r2/api/s3/tokens/).
