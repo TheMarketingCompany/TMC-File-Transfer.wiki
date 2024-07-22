@@ -58,7 +58,7 @@ Before you start, make sure you have the following information, as it is all man
     This is the name of your Cloudflare Page.
 - Make sure the account ID and page name do not contain any spaces or unwanted characters.
 
-## 3. `wrangler.toml`
+## 3. Edit the `wrangler.toml`
 - Ensure that the `database_id` is entered correctly and completely.
 - Perform a test by making a change to your page, pushing that change, and triggering the GitHub Action to validate the configuration.
 
