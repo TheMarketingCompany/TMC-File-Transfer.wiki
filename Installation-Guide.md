@@ -64,7 +64,7 @@ Before you start, make sure you have the following information, as it is all man
 - Perform a test by making a change to your page, pushing that change, and triggering the GitHub Action to validate the configuration.
 
 ## 4. Set CORS Configuration for the R2 Bucket
-To enable Cross-Origin Resource Sharing (CORS) for your R2 bucket, configure it with the following settings:
+To enable Cross-Origin Resource Sharing (CORS) for your R2 bucket, go into the settings of your bucket and configure it with the following settings:
 
 `
 [
