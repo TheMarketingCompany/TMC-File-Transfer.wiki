@@ -25,7 +25,7 @@ Before you start, make sure you have the following information, as it is all man
    - Instructions for creating a Cloudflare Page can be found in the [Cloudflare Pages documentation](https://developers.cloudflare.com/pages/get-started/direct-upload/#drag-and-drop). After you have confirmed the project name, the page is created and you are done with this step as the data comes via a Github CI pipeline.
 
 6. A **D1 Database**:
-   - Set up a D1 database by referring to this [D1 documentation](https://developers.cloudflare.com/d1/get-started/).
+   - Create a D1 Database and Copy your Database ID in your Cloudflare account under Workers & Pages. [Cloudflare dashboard](https://dash.cloudflare.com/).
 
 4. A **Cloudflare Account ID**:
    - You can find information on retrieving your Account ID in the [Cloudflare documentation](https://developers.cloudflare.com/fundamentals/setup/find-account-and-zone-ids/#find-account-id-workers-and-pages).
