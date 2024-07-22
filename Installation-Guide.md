@@ -47,7 +47,7 @@ Before you start, make sure you have the following information, as it is all man
 - Check the spelling, casing, and capitalization of the variables, as these are typically case-sensitive.
 
 ## 2. GitHub Secrets
-- Go to the repository settings under Actions secrets and variables and create the following:
+- Go to the repository settings under Secrets and Variables - Actions and create the following:
 - Ensure that the secret for the Cloudflare Account API Token is created correctly:
   - **CLOUDFLARE API TOKEN:** `CLOUDFLARE_API_TOKEN`
     Example: `CLOUDFLARE_API_TOKEN`=`-kIzixQzbUNtj5JfzNjS8BV9hpl1UZ7OHyIoE4at`
