@@ -10,13 +10,13 @@ Before you start, make sure you have the following information, as it is all man
    - Fork this repository . This will create a personal copy that you can modify without affecting the original project.
    - Make sure you allow actions in the actions menu in your forked repository. You can check the script first.
 
-1. **Create a Cloudflare Account**:
+2. **Create a Cloudflare Account**:
    - Here you can find all the information you need to [create a Cloudflare account](https://developers.cloudflare.com/fundamentals/setup/account/create-account/). Please do not forget to confirm your account.
 
-2. A **Cloudflare R2 Bucket**:
+3. A **Cloudflare R2 Bucket**:
    - Follow the [documentation to create an R2 bucket](https://developers.cloudflare.com/r2/buckets/create-buckets/). It will be necessary to add a credit card or Paypal account in the web interface. Please don't forget to add your billing address.
 
-3. A **Cloudflare R2 API Key**:
+4. A **Cloudflare R2 API Key**:
    - Create an R2 API key via the [Cloudflare documentation](https://developers.cloudflare.com/r2/api/s3/tokens/). Make sure that you use read and write permissions for objects.
 
 5. A **Cloudflare Account API Key**:
@@ -28,7 +28,7 @@ Before you start, make sure you have the following information, as it is all man
 6. A **D1 Database**:
    - Create a D1 Database and Copy your Database ID in your Cloudflare account under Workers & Pages. [Cloudflare dashboard](https://dash.cloudflare.com/).
 
-4. A **Cloudflare Account ID**:
+7. A **Cloudflare Account ID**:
    - You can find information on retrieving your Account ID in the [Cloudflare documentation](https://developers.cloudflare.com/fundamentals/setup/find-account-and-zone-ids/#find-account-id-workers-and-pages).
 
 # Install Steps for Configuring TMC-File-Transfer
@@ -95,15 +95,15 @@ To enable Cross-Origin Resource Sharing (CORS) for your R2 bucket, go into the s
 
 - **Test Expected Behavior**: Ensure that all functions of your application in the production environment work as expected. This may include user testing or automated testing.
 
-## 1. GitHub Action Workflow
+- ** 1. GitHub Action Workflow**
 - Check the YAML file for GitHub Actions (usually located in `.github/workflows/publish.yml`) to ensure all the steps for the build and upload process are defined correctly.
 - Ensure that the workflow responds to the correct branch to send changes to the production environment.
 
-## 2. Logs of GitHub Actions
+- **2. Logs of GitHub Actions**
 - Review the execution logs of your GitHub Action. Any errors or warnings can provide important insights into what is not working.
 - Pay attention to error messages related to authorization issues or configuration errors.
 
-## 3. Cloudflare Dashboard
+- **3. Cloudflare Dashboard**
 - Check the Cloudflare Dashboard for any warnings or errors related to your Cloudflare Pages configuration.
 - Sometimes, issues may arise from there that are not visible in the logs.
 
