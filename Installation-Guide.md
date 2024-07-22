@@ -8,7 +8,7 @@ Before you start, make sure you have the following information, as it is all man
 
 1. **Fork the Repository**:
    - Fork this repository . This will create a personal copy that you can modify without affecting the original project.
-   - Please make sure you allow the repository action in the Actions of your forked repository. You can check the script first.
+   - Make sure you allow actions in the actions menu in your forked repository. You can check the script first.
 
 1. **Create a Cloudflare Account**:
    - Here you can find all the information you need to [create a Cloudflare account](https://developers.cloudflare.com/fundamentals/setup/account/create-account/). Please do not forget to confirm your account.
