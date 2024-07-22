@@ -22,7 +22,7 @@ Before you start, make sure you have the following information, as it is all man
    - Information on generating your Account API Key can also be found in the same [Cloudflare documentation](https://developers.cloudflare.com/pages/how-to/use-direct-upload-with-continuous-integration/#get-credentials-from-cloudflare).
 
 5. A **Cloudflare Page**:
-   - Instructions for creating a Cloudflare Page can be found in the [Cloudflare Pages documentation](https://developers.cloudflare.com/pages/get-started/direct-upload/#drag-and-drop). After you have confirmed the project name, the page is created and you are done with this step as the data comes via a Github CI pipeline.
+   - Instructions for creating a Cloudflare Page can be found in the [Cloudflare Pages documentation](https://developers.cloudflare.com/pages/get-started/direct-upload/#drag-and-drop). After you have confirmed the project name, the page is created and you are done with this step.
 
 6. A **D1 Database**:
    - Create a D1 Database and Copy your Database ID in your Cloudflare account under Workers & Pages. [Cloudflare dashboard](https://dash.cloudflare.com/).
