@@ -18,9 +18,6 @@ Before you start, make sure you have the following information, as it is all man
 3. A **Cloudflare R2 API Key**:
    - Create an R2 API key via the [Cloudflare documentation](https://developers.cloudflare.com/r2/api/s3/tokens/). Make sure that you use read and write permissions for objects.
 
-4. A **Cloudflare Account ID**:
-   - You can find information on retrieving your Account ID in the [Cloudflare documentation](https://developers.cloudflare.com/fundamentals/setup/find-account-and-zone-ids/#find-account-id-workers-and-pages).
-
 5. A **Cloudflare Account API Key**:
    - Information on generating your Account API Key can also be found in the same [Cloudflare documentation](https://developers.cloudflare.com/pages/how-to/use-direct-upload-with-continuous-integration/).
 
@@ -29,6 +26,9 @@ Before you start, make sure you have the following information, as it is all man
 
 6. A **D1 Database**:
    - Set up a D1 database by referring to this [D1 documentation](https://developers.cloudflare.com/d1/get-started/).
+
+4. A **Cloudflare Account ID**:
+   - You can find information on retrieving your Account ID in the [Cloudflare documentation](https://developers.cloudflare.com/fundamentals/setup/find-account-and-zone-ids/#find-account-id-workers-and-pages).
 
 # Install Steps for Configuring TMC-File-Transfer
 
