@@ -19,7 +19,7 @@ Before you start, make sure you have the following information, as it is all man
    - Create an R2 API key via the [Cloudflare documentation](https://developers.cloudflare.com/r2/api/s3/tokens/). Make sure that you use read and write permissions for objects.
 
 4. A **Cloudflare Account ID**:
-   - You can find information on retrieving your Account ID in the [Cloudflare documentation](https://developers.cloudflare.com/pages/how-to/use-direct-upload-with-continuous-integration/).
+   - You can find information on retrieving your Account ID in the [Cloudflare documentation](https://developers.cloudflare.com/fundamentals/setup/find-account-and-zone-ids/#find-account-id-workers-and-pages).
 
 5. A **Cloudflare Account API Key**:
    - Information on generating your Account API Key can also be found in the same [Cloudflare documentation](https://developers.cloudflare.com/pages/how-to/use-direct-upload-with-continuous-integration/).
