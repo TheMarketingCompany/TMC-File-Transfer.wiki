@@ -34,7 +34,7 @@ Before you start, make sure you have the following information, as it is all man
 # Install Steps for Configuring TMC-File-Transfer
 
 ## 1. Environment Variables in Cloudflare Pages
-- Make sure you add the following environment variables exactly as described in the setting of your created Page. Make sure that you do that for "production":
+- Make sure you add the following environment variables exactly as described in the setting of your created Page. Make sure that you do that for "production". **It is necessary to encrypt the variables!**:
   - **R2 Access Key ID:** `KEY_ID`
     Example: `KEY_ID`=`4a0d42c43135ee64598f687ed738498`
   - **R2 Secret Access Key:** `KEY`
@@ -88,6 +88,8 @@ To enable Cross-Origin Resource Sharing (CORS) for your R2 bucket, go into the s
   }
 ]
 `
+
+## 5. 
 
 ## Additional Note
 If you still encounter issues after testing, it might be helpful to repeat the steps with another Cloudflare project or minimal examples to ensure that the problem is not specific to your current setup.
