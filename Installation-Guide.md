@@ -88,21 +88,24 @@ To enable Cross-Origin Resource Sharing (CORS) for your R2 bucket, go into the s
   }
 ]
 `
-## 5. GitHub Action Workflow
+
+## Testing and Validation
+
+- **Make Changes**: Make a small change in your project and push that change to the master or main branch, depending on what is configured for your production connection.
+
+- **Test Expected Behavior**: Ensure that all functions of your application in the production environment work as expected. This may include user testing or automated testing.
+
+## 1. GitHub Action Workflow
 - Check the YAML file for GitHub Actions (usually located in `.github/workflows/publish.yml`) to ensure all the steps for the build and upload process are defined correctly.
 - Ensure that the workflow responds to the correct branch to send changes to the production environment.
 
-## 6. Logs of GitHub Actions
+## 2. Logs of GitHub Actions
 - Review the execution logs of your GitHub Action. Any errors or warnings can provide important insights into what is not working.
 - Pay attention to error messages related to authorization issues or configuration errors.
 
-## 7. Cloudflare Dashboard
+## 3. Cloudflare Dashboard
 - Check the Cloudflare Dashboard for any warnings or errors related to your Cloudflare Pages configuration.
 - Sometimes, issues may arise from there that are not visible in the logs.
-
-## Testing and Validation
-- **Make Changes**: Make a small change in your project and push that change to the master or main branch, depending on what is configured for your production connection.
-- **Test Expected Behavior**: Ensure that all functions of your application in the production environment work as expected. This may include user testing or automated testing.
 
 ## Additional Note
 If you still encounter issues after testing, it might be helpful to repeat the steps with another Cloudflare project or minimal examples to ensure that the problem is not specific to your current setup.
