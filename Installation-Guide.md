@@ -43,6 +43,7 @@ Before you start, make sure you have the following information, as it is all man
     Example: `endpoint`=`https://152a1fcd0eebb96d1bc30d14b5a6af58.eu.r2.cloudflarestorage.com/`
   - **R2 Bucket:** `bucket` 
     Its the bucket name.
+    Example: `bucket`=`your-bucket`
 - Check the spelling, casing, and capitalization of the variables, as these are typically case-sensitive.
 
 ## 2. GitHub Secrets
