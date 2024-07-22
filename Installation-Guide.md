@@ -61,7 +61,6 @@ Before you start, make sure you have the following information, as it is all man
 ## 3. Edit the `wrangler.toml`
 - Replace the `database_id = "f0b16271-5dd6-4bec-9c35-87d9e82b4e7d"` with your own ID.
 - Commit and push your changes.
-- Perform a test by making a change to your page, pushing that change, and triggering the GitHub Action to validate the configuration.
 
 ## 4. Set CORS Configuration for the R2 Bucket
 To enable Cross-Origin Resource Sharing (CORS) for your R2 bucket, go into the settings of your bucket and configure it with the following settings:
