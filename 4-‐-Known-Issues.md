@@ -1,0 +1,2 @@
+1. The installation instructions for the Worker to realise time-based uploads are still missing. You can find the data for the Worker [here](https://github.com/TheMarketingCompany/TMC-File-Transfer/tree/main/CleanupWorker).
+If you are not confident about this but would like to use the tool now, we would recommend setting a [time-based deletion in the R2 bucket](https://developers.cloudflare.com/r2/buckets/object-lifecycles/).
