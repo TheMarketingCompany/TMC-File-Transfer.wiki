@@ -21,6 +21,7 @@ Before you start, make sure you have the following information, as it is all man
 
 5. A **Cloudflare Account API Key**:
    - Information on generating your Account API Key can also be found in the same [Cloudflare documentation](https://developers.cloudflare.com/pages/how-to/use-direct-upload-with-continuous-integration/#get-credentials-from-cloudflare).
+In addition to the `Account -> Cloudflare Pages -> Edit` Permission, you also need the `Account -> Workers Scrips -> Edit` Permission. 
 
 5. A **Cloudflare Page**:
    - Instructions for creating a Cloudflare Page can be found in the [Cloudflare Pages documentation](https://developers.cloudflare.com/pages/get-started/direct-upload/#drag-and-drop). After you have confirmed the project name, the page is created and you are done with this step.
@@ -59,8 +60,14 @@ Before you start, make sure you have the following information, as it is all man
     This is the name of your Cloudflare Page.
 - Make sure the account ID and page name do not contain any spaces or unwanted characters.
 
-## 3. Edit the `wrangler.toml`
+## 3. Edit the two `wrangler.toml` files
+Edit the wrangler.toml in the `main folder`:
 - Replace the `database_id = "f0b16271-5dd6-4bec-9c35-87d9e82b4e7d"` with your own ID.
+- Commit and push your changes.
+
+Edit the wrangler.toml in the `CleanupWorker folder`:
+- Replace the `database_id = "f0b16271-5dd6-4bec-9c35-87d9e82b4e7d"` with your own ID.
+- Replace the `bucket_name = "transfer"` with your own bucket.
 - Commit and push your changes.
 
 ## 4. Set CORS Configuration for the R2 Bucket
