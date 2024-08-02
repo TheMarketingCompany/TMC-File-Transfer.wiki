@@ -61,7 +61,7 @@ In addition to the `Account -> Cloudflare Pages -> Edit` Permission, you also ne
 - Make sure the account ID and page name do not contain any spaces or unwanted characters.
 
 ## 3. Edit the two `wrangler.toml` files
-Edit the wrangler.toml in the `main folder`:
+Edit the wrangler.toml in the `MAIN DIRECTORY`:
 - Replace the `database_id = "f0b16271-5dd6-4bec-9c35-87d9e82b4e7d"` with your own ID.
 - Commit and push your changes.
 
